@@ -12,7 +12,7 @@
 	<artifactId>aibackend</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>aibackend</name>
-	<description>backend for genxai</description>
+	<description>backend for Xrecap</description>
 	<url/>
 	<licenses>
 		<license/>
